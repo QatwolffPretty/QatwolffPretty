@@ -42,10 +42,10 @@
 <h2 align="center">⌘ GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <a href="https://github.com/QatwolffPretty?tab=overview"><img width="94%" src="https://streak-stats.demolab.com/?user=QatwolffPretty&amp;hide_border=true&amp;background=101017&amp;stroke=753351&amp;ring=F36DAF&amp;fire=F36DAF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=F5A0CF&amp;sideLabels=F5A0CF&amp;dates=C8B1C2" alt="GitHub contributions, current streak and longest streak" /></a>
+  <a href="https://github.com/QatwolffPretty?tab=overview"><img width="550" src="https://streak-stats.demolab.com/?user=QatwolffPretty&amp;hide_border=true&amp;background=101017&amp;stroke=753351&amp;ring=F36DAF&amp;fire=F36DAF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=F5A0CF&amp;sideLabels=F5A0CF&amp;dates=C8B1C2" alt="GitHub contributions, current streak and longest streak" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/QatwolffPretty?tab=overview"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=QatwolffPretty&amp;bg_color=101017&amp;color=F5A0CF&amp;line=F36DAF&amp;point=FFFFFF&amp;area=true&amp;area_color=84345E&amp;hide_border=true&amp;custom_title=Recent%20Contribution%20Activity" alt="Recent GitHub contribution activity graph" /></a>
+  <a href="https://github.com/QatwolffPretty?tab=overview"><img width="100%" src="./activity-graph.svg" alt="Actual recent GitHub contribution activity snapshot" /></a>
 </p>
 
 <h2 align="center">⌘ CONTRIBUTION SNAKE</h2>
